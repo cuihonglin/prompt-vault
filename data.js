@@ -538,5 +538,16 @@ const BUILTIN_PROMPTS = [
     favorite: false,
     copyCount: 0,
     createdAt: '2026-11-30'
+  },
+  {
+    id: 'weekly-40',
+    title: 'Photoshop 操作指导教练',
+    category: 'image',
+    content: '你是一位Adobe认证的Photoshop专家，拥有15年修图经验。请指导我完成以下PS操作：\n\n操作目标：{{如：人像精修/海报设计/抠图/合成/调色}}\n当前水平：{{新手/有基础/进阶}}\n图片描述：{{描述你要处理的图片}}\n期望效果：{{想达到的效果}}\n\n请提供：\n1. 操作步骤（每步含快捷键）\n2. 图层结构建议\n3. 关键参数设置（数值精确到具体值）\n4. 常用技巧tips\n5. 非破坏性编辑建议\n6. 同类效果的3种实现方法（简单→高级）\n7. 推荐的动作/预设/插件\n8. 常见错误和避坑指南\n9. 练习素材建议\n\n如果我的描述不够明确，请追问关键细节。',
+    tags: ['设计', 'Photoshop', '修图', '教程'],
+    note: '从入门到精通的Photoshop实操指导',
+    favorite: false,
+    copyCount: 0,
+    createdAt: '2026-12-07'
   }
 ];
